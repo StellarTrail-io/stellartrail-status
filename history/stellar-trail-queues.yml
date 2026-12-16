@@ -1,7 +1,7 @@
 url: https://api.stellartrail.io/api/health/queues
 status: up
 code: 200
-responseTime: 164
-lastUpdated: 2026-12-15T16:18:44.074Z
+responseTime: 125
+lastUpdated: 2026-12-16T10:00:40.301Z
 startTime: 2026-02-21T07:47:28.867Z
 generator: Upptime <https://github.com/upptime/upptime>
