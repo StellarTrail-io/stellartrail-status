@@ -97,11 +97,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.stellartrail.io.ico",
     "slug": "stellar-trail-ai-coach",
     "status": "down",
-    "uptime": "94.95%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.73%",
-    "uptimeYear": "94.95%",
+    "uptime": "94.94%",
+    "uptimeDay": "97.68%",
+    "uptimeWeek": "99.67%",
+    "uptimeMonth": "98.66%",
+    "uptimeYear": "94.94%",
     "time": 184,
     "timeDay": 154,
     "timeWeek": 239,
@@ -130,7 +130,7 @@
       "2026-06-20": 437,
       "2026-10-28": 232,
       "2026-12-06": 556,
-      "2026-12-29": 0
+      "2026-12-29": 33
     }
   },
   {
